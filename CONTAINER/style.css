@@ -1,0 +1,93 @@
+html,
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  padding-top: 20px;
+  background: center center fixed;
+  background-size: auto 300px;
+  background-repeat: repeat;
+  background-image: url(https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg);
+}
+
+.h1 {
+  text-align: center;
+  color: whitesmoke;
+  margin-bottom: 20px;
+  width: 100%;
+  font-size: 65px;
+}
+
+.cards {
+  display: flex;
+  justify-content: flex-start;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.blog-post-card1,
+.blog-post-card2,
+.blog-post-card3 {
+  position: static;
+  width: 350px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.blog-post-card3 {
+  margin-left: auto;
+}
+
+.post-content1,
+.post-content2,
+.post-content3 {
+  padding: 20px;
+}
+
+.read-more1,
+.read-more2,
+.read-more3 {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  border: solid;
+}
+
+.read-more1:hover,
+.read-more2:hover,
+.read-more3:hover {
+  background-color: #555;
+  cursor: pointer;
+}
+
+.post-img1,
+.post-img2,
+.post-img3 {
+  width: 100%;
+  height: auto;
+  border-bottom: 5px solid #333;
+}
+
+.post-title1,
+.post-excerpt1,
+.post-title2,
+.post-excerpt2,
+.post-title3,
+.post-excerpt3 {
+  color: #333;
+  margin: 0 0 10px;
+}
